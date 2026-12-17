@@ -51,7 +51,7 @@ public class Ejercicio06 {
             }
         }
 
-        // Construcción de la cadena acumuladora final
+       
         for (int i = 0; i < productos.length; i++) {
             if (tazasCompradas[i] > 0) {
                 double valorCancelar = tazasCompradas[i] * precios[i];
