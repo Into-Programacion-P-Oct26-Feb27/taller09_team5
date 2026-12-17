@@ -31,7 +31,7 @@ public class Ejercicio03 {
         
         media = (double) suma / arreglo.length;
 
-        // 3. Contar cuántos están arriba y cuántos por debajo de la media
+        
         for (int i = 0; i < arreglo.length; i++) {
             if (arreglo[i] > media) {
                 arribaMedia = arribaMedia + 1;
